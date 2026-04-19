@@ -1,0 +1,14 @@
+metric,value
+Coverage Score (Before),157.77
+Coverage Score (After),156.13
+Coverage Improvement %,-1.04
+Workload Std-Dev (Before),3766.22
+Workload Std-Dev (After),2707.23
+Workload Variance Reduction %,28.12
+Performance Spread (Before),0.662
+Performance Spread (After),0.7
+Spread Reduction %,-5.64
+Rep-Count CV (Before),20.57
+Rep-Count CV (After),12.95
+Reps Reassigned,29.0
+Reps Reassigned %,5.8
